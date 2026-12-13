@@ -1,16 +1,5 @@
 ### fernbacher
 
-<br>
-
-**pinned**
-
-- [`Forged`](https://github.com/fernbacher/Forged) - Linux native Windows debloat/optimization toolchain.
-- [`cachyos-optimization`](https://github.com/fernbacher/cachyos-optimization) - Archived practical guide for getting the most out of mid-range gaming hardware on CachyOS
-- [`helium-aerynos`](https://github.com/fernbacher/helium-aerynos) - repository that packages Helium's signed upstream x86_64 binary tarball as an AerynOS .stone package.
-- [`scx-manager-gtk`](https://github.com/fernbacher/scx-manager-gtk) - GTK4/libadwaita rewrite of CachyOS's scx-manager. Same scx_loader backend, a frontend that actually looks like it belongs on GNOME.
-
-<br>
-
 <sub>UTC+3 · <a href="https://discord.gg/6euRsktJwR">discord</a></sub>
 
 <a href="https://aerynos.com"><img src="https://raw.githubusercontent.com/AerynOS/brand/main/svg/logo-dark.svg" alt="AerynOS" height="24"></a>&nbsp;&nbsp;
