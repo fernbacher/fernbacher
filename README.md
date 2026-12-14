@@ -1,7 +1,5 @@
 ### fernbacher
 
-<sub>UTC+3 · <a href="https://discord.gg/6euRsktJwR">discord</a></sub>
-
 <a href="https://aerynos.com"><img src="https://raw.githubusercontent.com/AerynOS/brand/main/svg/logo-dark.svg" alt="AerynOS" height="24"></a>&nbsp;&nbsp;
 <a href="https://www.vim.org"><img src="https://cdn.simpleicons.org/vim/019733" alt="Vim" height="24"></a>&nbsp;&nbsp;
 <a href="https://helium.computer"><img src="https://raw.githubusercontent.com/imputnet/helium/main/resources/branding/product_logo.svg" alt="Helium" height="24"></a>&nbsp;&nbsp;
